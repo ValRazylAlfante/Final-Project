@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" role="img" aria-label="Shield with a check mark">
+  <path d="M100 10 L180 40 V105 C180 155 145 190 100 210 C55 190 20 155 20 105 V40 Z" fill="#12263f"/>
+  <path d="M100 26 L166 50 V105 C166 147 137 177 100 195 C63 177 34 147 34 105 V50 Z" fill="#0f766e"/>
+  <path d="M68 108 L92 132 L138 82" fill="none" stroke="#ffffff" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
